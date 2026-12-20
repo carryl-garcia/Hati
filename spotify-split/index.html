@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hati</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#F6F5F1;--ink:#1B1F1C;--mut:#5B635D;--line:#E4E6E0;--bd:#CFD3CC;--g:#17A34A;--gd:#116B34;--red:#B42318;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:430px;margin:0 auto;padding:20px 16px 32px;display:flex;flex-direction:column;gap:12px}
+.hd{display:flex;align-items:center;gap:10px}.hd b{font-size:22px;display:block;line-height:1.1}.hd small{color:var(--mut);font-size:14px}
+.lg{width:44px;height:44px;border-radius:50%;background:#A9CBA4;display:grid;place-items:center;flex:none}
+.nav{display:flex;align-items:center;justify-content:space-between}.nav b{font-size:16px}
+.bt{min-height:44px;padding:0 16px;border:1px solid var(--bd);border-radius:12px;background:#fff;font:600 14px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.bt.grn{background:var(--g);border-color:var(--g);color:#fff;font-weight:700;width:100%}.bt.gd{background:var(--gd);border-color:var(--gd);color:#fff;font-weight:700}.bt.rej{color:var(--red);border-color:var(--red);font-weight:700}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
+.sum{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}.sum b{color:var(--ink);font-size:15px}
+.gauge{position:relative;width:260px;max-width:100%;margin:6px auto 12px}.gauge svg{width:100%;display:block}.gauge div{position:absolute;left:0;right:0;bottom:4px;text-align:center}.gauge b{font-size:36px;line-height:1.1;display:block}.gauge span{font-size:13px;color:var(--mut)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;white-space:nowrap}.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.cp{background:#DDF3E4;color:#116B34}.cu{background:#FDE3E1;color:#A3231C}.cw{background:#FFF0C2;color:#7A4E00}
+.pay{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}.pay small{display:block;color:var(--mut);font-size:12px}.pay b{display:block;word-break:break-word}
+.hero{border-radius:22px;overflow:hidden}
+.scene{position:relative;min-height:214px;overflow:hidden;display:flex;align-items:center;justify-content:flex-end;padding:56px 14px 14px}
+.bunny{position:absolute;left:-34px;bottom:-30px;width:240px;height:230px}
+.scene .chip{position:absolute;top:14px;right:14px;background:transparent;border:1.5px solid currentColor}
+.bub{position:relative;width:calc(100% - 178px);min-width:150px;background:#fff;border-radius:16px 16px 16px 4px;padding:12px 14px}
+.cta{display:flex;align-items:center;justify-content:center;width:calc(100% - 24px);margin:0 12px 12px;min-height:48px;border:0;border-radius:14px;font:700 16px Inter,system-ui,sans-serif;color:#fff;background:var(--red);cursor:pointer;text-decoration:none}
+.heroacts{display:flex;gap:8px;margin:0 12px 12px}.heroacts .bt{flex:1;min-height:48px}
+h2{font-size:14px;margin:6px 0 0;color:var(--mut);font-weight:700}
+.row{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px}
+.rowh{display:flex;align-items:center;gap:12px}.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;flex:none}.nm{flex:1;min-width:0}.nm b{display:block}.nm span{font-size:13px;color:var(--mut)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.acts .bt{flex:0 1 auto}.rv .acts .bt{flex:1}
+.rv{border:1.5px solid #F2B01E}.rc{display:block;width:100%;max-height:260px;object-fit:contain;background:#ECEDE8;border-radius:12px;margin:12px 0}.ph{height:96px;display:grid;place-items:center;color:var(--mut);font-size:13px}
+.acc{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;min-height:44px;padding:0 16px;background:#fff;border:1px solid var(--bd);border-radius:12px;font:600 14px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+input[type=text],input:not([type]){font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;margin-top:8px}
+.rowh[role=button]{cursor:pointer}
+</style></head><body><main>
+<div class="hd"><div class="lg"><svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><ellipse cx="36" cy="26" rx="9" ry="22" fill="#fff"/><ellipse cx="62" cy="26" rx="9" ry="22" fill="#fff"/><ellipse cx="50" cy="64" rx="34" ry="30" fill="#fff"/><circle cx="38" cy="62" r="8" fill="#fff" stroke="#2740C8" stroke-width="2"/><circle cx="38" cy="63" r="4.5" fill="#2740C8"/><circle cx="62" cy="62" r="8" fill="#fff" stroke="#2740C8" stroke-width="2"/><circle cx="62" cy="63" r="4.5" fill="#2740C8"/></svg></div><div><b>Hati</b><small id="sub">Loading…</small></div></div>
+<div id="app" style="display:flex;flex-direction:column;gap:12px"></div>
+<input type="file" id="file" accept="image/*" style="display:none">
+</main>
+<script>
+const API = "https://xmgkjisthhobfsjejaon.supabase.co/functions/v1/api";
+
+const $ = s => document.querySelector(s);
+function h(t, p, ...k) { const e = document.createElement(t); for (const x in p || {}) { if (x === "onclick") e.onclick = p[x]; else if (x === "class") e.className = p[x]; else e.setAttribute(x, p[x]); }
+  k.forEach(c => { if (c != null && c !== false) e.append(c) }); return e }
+function svg(s) { const t = document.createElement("template"); t.innerHTML = s.trim(); return t.content.firstElementChild }
+const MN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const PAL = ["#BBD3F2","#FBE7A1","#F4B9AE","#E3C3EC","#BFE3C9","#C7E3E8","#F5D6A8"];
+let token = new URLSearchParams(location.search).get("t") || "";
+try { if (token) localStorage.setItem("ss_t", token); else token = localStorage.getItem("ss_t") || ""; } catch (e) {}
+let month = new Date(Date.now() + 8 * 36e5).toISOString().slice(0, 7), S = null, busy = false, uploadFor = null;
+const open = new Set(), acc = { add: false, set: false };
+const mname = () => MN[+month.slice(5) - 1], label = () => mname() + " " + month.slice(0, 4);
+const money = x => "₱" + (Math.round(x * 100) / 100).toLocaleString("en-PH");
+const sdate = iso => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "Asia/Manila" });
+function shift(d) { const [y, m] = month.split("-").map(Number); month = new Date(Date.UTC(y, m - 1 + d, 1)).toISOString().slice(0, 7); load() }
+async function call(action, extra) {
+  const r = await fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-token": token }, body: JSON.stringify({ action, month, ...extra }) });
+  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || "Something went wrong"); return j }
+async function load() { try { S = await call("state"); render() } catch (e) { $("#sub").textContent = e.message; $("#app").textContent = "" } }
+async function act(action, extra) { if (busy) return; busy = true; try { const r = await call(action, extra); if (action === "remind") alert(r.sent ? "Reminder sent to Telegram ✓" : (r.reason || r.error || "Not sent")); await load() } catch (e) { alert(e.message) } busy = false }
+function shrink(f) { return new Promise((ok, no) => { const i = new Image(); i.onload = () => { const s = Math.min(1, 1400 / Math.max(i.width, i.height)), c = document.createElement("canvas");
+  c.width = i.width * s; c.height = i.height * s; c.getContext("2d").drawImage(i, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", .8).split(",")[1]) }; i.onerror = no; i.src = URL.createObjectURL(f) }) }
+function pick(id) { uploadFor = id; $("#file").click() }
+$("#file").onchange = async e => { const f = e.target.files[0]; e.target.value = ""; if (!f) return; try { await act("receipt", { member_id: uploadFor, data: await shrink(f) }) } catch (x) { alert("Couldn't read that image") } };
+function copyNum(t) { const m = (t || "").match(/\+?\d[\d\s-]{7,}\d/), v = m ? m[0].replace(/[\s-]/g, "") : t; (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(() => alert("Copied: " + v)).catch(() => prompt("Copy this:", v)) }
+function copyLink(m) { const u = location.origin + location.pathname + "?t=" + m.token; navigator.clipboard.writeText(u).then(() => alert("Personal link copied for " + m.name)).catch(() => prompt("Copy this link:", u)) }
+
+const btn = (l, fn, c) => h("button", { class: "bt" + (c ? " " + c : ""), onclick: fn }, l);
+const chip = (l, c) => h("span", { class: "chip " + c }, l);
+const av = (m, ms) => h("div", { class: "av", style: "background:" + PAL[Math.max(0, ms.findIndex(x => x.id === m.id)) % PAL.length] }, (m.name[0] || "?").toUpperCase());
+const kind = m => m.paid ? "p" : m.status === "pending" ? "w" : "u";
+const CH = { p: ["Paid", "cp"], w: ["Pending", "cw"], u: ["Unpaid", "cu"] };
+const BUN = '<svg class="bunny" viewBox="0 0 240 230" aria-hidden="true"><ellipse cx="72" cy="64" rx="18" ry="56" fill="#fff" transform="rotate(-16 72 64)"/><ellipse cx="136" cy="72" rx="17" ry="52" fill="#fff" transform="rotate(18 136 72)"/><ellipse cx="72" cy="168" rx="94" ry="84" fill="#fff"/><circle cx="24" cy="150" r="40" fill="#fff" stroke="#2740C8" stroke-width="2.5"/><circle cx="26" cy="148" r="15" fill="#2740C8"/><circle cx="34" cy="139" r="5" fill="#D6E4F0"/><circle cx="130" cy="172" r="42" fill="#fff" stroke="#2740C8" stroke-width="2.5"/><circle cx="126" cy="164" r="17" fill="#2740C8"/><circle cx="136" cy="153" r="5.5" fill="#D6E4F0"/><polygon points="54,200 72,204 57,215" fill="#2740C8"/></svg>';
+
+function gauge(ms, st) {
+  const tot = ms.length || 1, paid = ms.filter(m => m.paid).length, pend = ms.filter(m => m.status === "pending" && !m.paid).length, A = parseFloat(st.amount), hasA = isFinite(A);
+  const a = (c, x) => `<path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="${c}" stroke-width="14" stroke-linecap="round" pathLength="100" ${x || ""}/>`;
+  let s = a("#E4E6E0");
+  if (pend) s += a("#F2B01E", `stroke-dasharray="${pend / tot * 100} 100" stroke-dashoffset="${-paid / tot * 100}"`);
+  if (paid) s += a("#17A34A", `stroke-dasharray="${paid / tot * 100} 100"`);
+  const g = h("div", { class: "gauge" }, svg('<svg viewBox="0 0 200 110" role="img" aria-label="' + paid + ' of ' + ms.length + ' paid">' + s + '</svg>'),
+    h("div", {}, h("b", {}, hasA ? money(paid * A) : paid + "/" + ms.length), h("span", {}, hasA ? "of " + money(tot * A) + " collected" : "paid")));
+  return g }
+
+function memberView(app, ms, st) {
+  const me = ms.find(m => m.id === S.me.id), k = me ? kind(me) : "u", nm = S.me.name, A = parseFloat(st.amount), rej = me && me.status === "rejected" && !me.paid;
+  if (me) {
+    if (k === "u" && st.pay_to) app.append(h("div", { class: "pay" }, h("div", {}, h("small", {}, "Pay to"), h("b", {}, st.pay_to)), btn("Copy number", () => copyNum(st.pay_to))));
+    const T = { u: ["#F8C5C3", "#B42318", "#FFE5E0", "UNPAID"], w: ["#FFE9A8", "#7A4E00", "#fff", "PENDING"], p: ["#A9CBA4", "#116B34", "#DDF3E4", "PAID"] }[k];
+    const bub = k === "p" ? [h("b", {}, nm), ", you're already paid for " + mname() + "! ✓"]
+      : k === "w" ? ["Thanks, ", h("b", {}, nm), "! Your receipt is in. Waiting for the admin to confirm it."]
+      : rej ? [h("b", {}, nm), ", your receipt was rejected. Please upload a clear one again."]
+      : [h("b", {}, nm), ", your " + mname() + " share" + (isFinite(A) ? " of " : " "), isFinite(A) ? h("b", { style: "color:#B42318" }, money(A)) : null, " is still waiting."];
+    const hero = h("div", { class: "hero", style: "background:" + T[0] }, h("div", { class: "scene" }, svg(BUN), h("span", { class: "chip", style: "color:" + T[1] }, rej ? "REJECTED" : T[3]), h("div", { class: "bub", style: "background:" + T[2] }, ...bub)));
+    if (k === "u") hero.append(btn("+ Upload receipt", () => pick(me.id), "cta"));
+    else if (k === "w") hero.append(h("div", { class: "heroacts" }, me.receipt_url ? h("a", { class: "bt", href: me.receipt_url, target: "_blank", rel: "noopener" }, "View receipt") : null, btn("Replace", () => pick(me.id))));
+    else if (me.receipt_url) hero.append(h("div", { class: "heroacts" }, h("a", { class: "bt", href: me.receipt_url, target: "_blank", rel: "noopener" }, "View receipt")));
+    else hero.append(h("div", { style: "height:12px" }));
+    app.append(hero);
+  }
+  app.append(h("h2", {}, "The others"));
+  const rank = m => kind(m) === "u" ? 0 : kind(m) === "w" ? 1 : 2;
+  ms.filter(m => !me || m.id !== me.id).sort((a, b) => rank(a) - rank(b)).forEach(m => {
+    const kk = kind(m), c = CH[kk], sub = kk === "p" ? "Paid" + (m.paid_at ? " " + sdate(m.paid_at) : "") : kk === "w" ? "Waiting for confirmation" : "Not paid yet";
+    app.append(h("div", { class: "row" }, h("div", { class: "rowh" }, av(m, ms), h("div", { class: "nm" }, h("b", {}, m.name), h("span", {}, sub)), chip(c[0], c[1])))) }) }
+
+function adminView(app, ms, st) {
+  const pend = ms.filter(m => m.status === "pending" && !m.paid);
+  if (pend.length) { app.append(h("h2", {}, "Needs your review (" + pend.length + ")"));
+    pend.forEach(m => app.append(h("div", { class: "card rv" }, h("div", { class: "rowh" }, av(m, ms), h("div", { class: "nm" }, h("b", {}, m.name), h("span", {}, "Receipt uploaded")), chip("Pending", "cw")),
+      m.receipt_url ? h("a", { href: m.receipt_url, target: "_blank", rel: "noopener" }, h("img", { class: "rc", src: m.receipt_url, alt: "Receipt from " + m.name })) : h("div", { class: "rc ph" }, "No image"),
+      h("div", { class: "acts" }, btn("Confirm", () => act("review", { member_id: m.id, decision: "confirm" }), "gd"), btn("Reject", () => act("review", { member_id: m.id, decision: "reject" }), "rej"))))) }
+  app.append(h("h2", {}, "Everyone"));
+  ms.filter(m => !pend.includes(m)).sort((a, b) => (a.paid ? 1 : 0) - (b.paid ? 1 : 0)).forEach(m => {
+    const c = CH[kind(m)], isOpen = open.has(m.id), a = h("div", { class: "acts" });
+    if (!m.paid) a.append(btn("Mark paid", () => act("pay", { member_id: m.id, paid: true })), btn("Copy link", () => copyLink(m)));
+    if (isOpen) { if (m.paid) a.append(btn("Undo paid", () => act("pay", { member_id: m.id, paid: false })), btn("Copy link", () => copyLink(m)));
+      a.append(btn("Upload receipt", () => pick(m.id)), m.receipt_url ? h("a", { class: "bt", href: m.receipt_url, target: "_blank", rel: "noopener" }, "View receipt") : null, btn("Remove", () => confirm("Remove " + m.name + "?") && act("remove", { member_id: m.id }), "rej")) }
+    const head = h("div", { class: "rowh", role: "button", tabindex: "0", "aria-expanded": String(isOpen), onclick: () => { open.has(m.id) ? open.delete(m.id) : open.add(m.id); render() } }, av(m, ms),
+      h("div", { class: "nm" }, h("b", {}, m.name), h("span", {}, m.paid ? "Paid" + (m.paid_at ? " " + sdate(m.paid_at) : "") : m.status === "rejected" ? "Receipt rejected" : "Not paid yet")), chip(c[0], c[1]));
+    head.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); head.click() } };
+    app.append(h("div", { class: "row" }, head, a.children.length ? a : null)) });
+  const nm = h("input", { placeholder: "Friend's name" }), tg = h("input", { placeholder: "Telegram username (optional, for @mention)" });
+  app.append(btn("Add a member", () => { acc.add = !acc.add; render() }, "acc"), ...(acc.add ? [h("div", { class: "card" }, nm, tg, h("div", { class: "acts" }, btn("Add", () => nm.value.trim() && act("add", { name: nm.value.trim(), tg: tg.value.trim() }), "gd")))] : []));
+  const am = h("input", { placeholder: "Amount each (e.g. 90)", value: st.amount || "" }), pt = h("input", { placeholder: "Pay to (e.g. GCash 09XX XXX XXXX – name)", value: st.pay_to || "" });
+  app.append(btn("Payment details", () => { acc.set = !acc.set; render() }, "acc"), ...(acc.set ? [h("div", { class: "card" }, am, pt, h("div", { class: "acts" }, btn("Save", () => act("settings", { amount: am.value.trim(), pay_to: pt.value.trim() }), "gd")))] : [])) }
+
+function render() {
+  const app = $("#app"); app.textContent = ""; const ms = S.members, st = S.settings, paid = ms.filter(m => m.paid).length, A = parseFloat(st.amount);
+  $("#sub").textContent = S.admin ? "Admin view" : "Hi " + S.me.name + "!";
+  app.append(h("div", { class: "nav" }, btn("‹ Prev", () => shift(-1)), h("b", {}, label()), btn("Next ›", () => shift(1))));
+  const sum = h("div", { class: "card" }, h("div", { class: "sum" }, h("b", {}, paid + " of " + ms.length + " paid"), h("span", {}, isFinite(A) ? money(A) + " each" : "")), gauge(ms, st));
+  if (S.admin && ms.some(m => !m.paid && m.status !== "pending")) sum.append(btn("Send Telegram reminder now", () => act("remind"), "grn"));
+  app.append(sum);
+  S.admin ? adminView(app, ms, st) : memberView(app, ms, st) }
+load();
+</script></body></html>
