@@ -1,2 +1,2 @@
 # Hati
-a simple tracker for splitting a shared subscription
+Hati is a lightweight web app for splitting shared subscription costs, like a Spotify family plan, among peers. Each person gets a personal link with no account needed, where they can see who has paid, upload a receipt, and wait for the admin's confirmation. The admin approves or rejects receipts, and a scheduled Telegram bot posts a monthly reminder that @mentions only the people who haven't paid yet.
