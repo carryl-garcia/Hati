@@ -9,7 +9,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:430px;margin:0 auto;padding:20px 16px 32px;display:flex;flex-direction:column;gap:12px}
 .hd{display:flex;align-items:center;gap:10px}.hd b{font-size:22px;display:block;line-height:1.1}.hd small{color:var(--mut);font-size:14px}
-.lg{width:44px;height:44px;border-radius:50%;background:#A9CBA4;display:grid;place-items:center;flex:none}
+.lg{width:44px;height:45px;flex:none}.lg svg{display:block;width:100%;height:100%}
 .nav{display:flex;align-items:center;justify-content:space-between}.nav b{font-size:16px}
 .bt{min-height:44px;padding:0 16px;border:1px solid var(--bd);border-radius:12px;background:#fff;font:600 14px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .bt.grn{background:var(--g);border-color:var(--g);color:#fff;font-weight:700;width:100%}.bt.gd{background:var(--gd);border-color:var(--gd);color:#fff;font-weight:700}.bt.rej{color:var(--red);border-color:var(--red);font-weight:700}
@@ -20,10 +20,10 @@ main{max-width:430px;margin:0 auto;padding:20px 16px 32px;display:flex;flex-dire
 .cp{background:#DDF3E4;color:#116B34}.cu{background:#FDE3E1;color:#A3231C}.cw{background:#FFF0C2;color:#7A4E00}
 .pay{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}.pay small{display:block;color:var(--mut);font-size:12px}.pay b{display:block;word-break:break-word}
 .hero{border-radius:22px;overflow:hidden}
-.scene{position:relative;min-height:214px;overflow:hidden;display:flex;align-items:center;justify-content:flex-end;padding:56px 14px 14px}
-.bunny{position:absolute;left:-34px;bottom:-30px;width:240px;height:230px}
+.scene{position:relative;min-height:222px;overflow:hidden;display:flex;align-items:center;justify-content:flex-end;padding:56px 14px 14px}
+.bunny{position:absolute;left:0;bottom:0;width:198px;height:222px}
 .scene .chip{position:absolute;top:14px;right:14px;background:transparent;border:1.5px solid currentColor}
-.bub{position:relative;width:calc(100% - 178px);min-width:150px;background:#fff;border-radius:16px 16px 16px 4px;padding:12px 14px}
+.bub{position:relative;width:calc(100% - 160px);min-width:140px;background:#fff;border-radius:16px 16px 16px 4px;padding:12px 14px}
 .cta{display:flex;align-items:center;justify-content:center;width:calc(100% - 24px);margin:0 12px 12px;min-height:48px;border:0;border-radius:14px;font:700 16px Inter,system-ui,sans-serif;color:#fff;background:var(--red);cursor:pointer;text-decoration:none}
 .heroacts{display:flex;gap:8px;margin:0 12px 12px}.heroacts .bt{flex:1;min-height:48px}
 h2{font-size:14px;margin:6px 0 0;color:var(--mut);font-weight:700}
@@ -33,9 +33,9 @@ h2{font-size:14px;margin:6px 0 0;color:var(--mut);font-weight:700}
 .rv{border:1.5px solid #F2B01E}.rc{display:block;width:100%;max-height:260px;object-fit:contain;background:#ECEDE8;border-radius:12px;margin:12px 0}.ph{height:96px;display:grid;place-items:center;color:var(--mut);font-size:13px}
 .acc{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;min-height:44px;padding:0 16px;background:#fff;border:1px solid var(--bd);border-radius:12px;font:600 14px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer}
 input[type=text],input:not([type]){font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;margin-top:8px}
-.rowh[role=button]{cursor:pointer}
+.rowh[role=button]{cursor:pointer}.pick{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);cursor:pointer}#sub a{color:inherit}
 </style></head><body><main>
-<div class="hd"><div class="lg"><svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><ellipse cx="36" cy="26" rx="9" ry="22" fill="#fff"/><ellipse cx="62" cy="26" rx="9" ry="22" fill="#fff"/><ellipse cx="50" cy="64" rx="34" ry="30" fill="#fff"/><circle cx="38" cy="62" r="8" fill="#fff" stroke="#2740C8" stroke-width="2"/><circle cx="38" cy="63" r="4.5" fill="#2740C8"/><circle cx="62" cy="62" r="8" fill="#fff" stroke="#2740C8" stroke-width="2"/><circle cx="62" cy="63" r="4.5" fill="#2740C8"/></svg></div><div><b>Hati</b><small id="sub">Loading…</small></div></div>
+<div class="hd"><div class="lg"><svg aria-hidden="true" width="33" height="34" viewBox="0 0 33 34" fill="none" xmlns="http://www.w3.org/2000/svg"> <rect width="33" height="33" rx="16.5" fill="#8EB98B"/> <path d="M30.9557 22.6327C30.9557 28.8423 24.4836 33.8761 16.4999 33.8761C8.51625 33.8761 2.04419 28.8423 2.04419 22.6327C2.04419 16.4232 8.51625 11.3894 16.4999 11.3894C24.4836 11.3894 30.9557 16.4232 30.9557 22.6327Z" fill="white"/> <path d="M16.0619 12.1195C16.0619 17.0387 14.4929 21.0265 12.5575 21.0265C10.622 21.0265 9.05304 17.0387 9.05304 12.1195C9.05304 7.20022 10.622 3.21239 12.5575 3.21239C14.4929 3.21239 16.0619 7.20022 16.0619 12.1195Z" fill="white"/> <path d="M23.3628 12.1195C23.3628 17.0387 21.8592 21.0265 20.0044 21.0265C18.1496 21.0265 16.646 17.0387 16.646 12.1195C16.646 7.20022 18.1496 3.21239 20.0044 3.21239C21.8592 3.21239 23.3628 7.20022 23.3628 12.1195Z" fill="white"/> <mask id="stroke0_6_654" fill="white"> <path d="M15.7699 21.0265C15.7699 23.4459 13.678 25.4071 11.0974 25.4071C8.51678 25.4071 6.4248 23.4459 6.4248 21.0265C6.4248 18.6072 8.51678 16.646 11.0974 16.646C13.678 16.646 15.7699 18.6072 15.7699 21.0265Z"/> </mask> <ellipse cx="11.0974" cy="21.0265" rx="4.67257" ry="4.38053" stroke-width="1.65" stroke="#263FBD" mask="url(#stroke0_6_654)"/> <mask id="stroke1_6_654" fill="white"> <path d="M26.8673 21.0265C26.8673 23.4459 24.7754 25.4071 22.1948 25.4071C19.6142 25.4071 17.5222 23.4459 17.5222 21.0265C17.5222 18.6072 19.6142 16.646 22.1948 16.646C24.7754 16.646 26.8673 18.6072 26.8673 21.0265Z"/> </mask> <ellipse cx="22.1948" cy="21.0265" rx="4.67257" ry="4.38053" stroke-width="1.65" stroke="#263FBD" mask="url(#stroke1_6_654)"/> <circle cx="12.1194" cy="20.8805" r="1.89823" fill="#263FBD"/> <circle cx="20.2964" cy="20.8805" r="1.89823" fill="#263FBD"/> <circle cx="13.2875" cy="20.0044" r="0.730089" fill="#D8E3E6"/> <circle cx="21.4647" cy="20.0044" r="0.730089" fill="#D8E3E6"/> <path d="M15.9739 25.4858C16.2428 25.147 16.7572 25.147 17.0261 25.4858V25.4858C17.3756 25.926 17.0621 26.5752 16.5 26.5752V26.5752C15.9379 26.5752 15.6244 25.926 15.9739 25.4858V25.4858Z" fill="#263FBD"/> </svg></div><div><b>Hati</b><small id="sub">Loading…</small></div></div>
 <div id="app" style="display:flex;flex-direction:column;gap:12px"></div>
 <input type="file" id="file" accept="image/*" style="display:none">
 </main>
@@ -50,6 +50,8 @@ const MN = ["January","February","March","April","May","June","July","August","S
 const PAL = ["#BBD3F2","#FBE7A1","#F4B9AE","#E3C3EC","#BFE3C9","#C7E3E8","#F5D6A8"];
 let token = new URLSearchParams(location.search).get("t") || "";
 try { if (token) localStorage.setItem("ss_t", token); else token = localStorage.getItem("ss_t") || ""; } catch (e) {}
+let join = new URLSearchParams(location.search).get("j") || "";
+try { if (join) localStorage.setItem("ss_j", join); else join = localStorage.getItem("ss_j") || ""; } catch (e) {}
 let month = new Date(Date.now() + 8 * 36e5).toISOString().slice(0, 7), S = null, busy = false, uploadFor = null;
 const open = new Set(), acc = { add: false, set: false };
 const mname = () => MN[+month.slice(5) - 1], label = () => mname() + " " + month.slice(0, 4);
@@ -57,9 +59,11 @@ const money = x => "₱" + (Math.round(x * 100) / 100).toLocaleString("en-PH");
 const sdate = iso => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "Asia/Manila" });
 function shift(d) { const [y, m] = month.split("-").map(Number); month = new Date(Date.UTC(y, m - 1 + d, 1)).toISOString().slice(0, 7); load() }
 async function call(action, extra) {
-  const r = await fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-token": token }, body: JSON.stringify({ action, month, ...extra }) });
+  const r = await fetch(API, { method: "POST", headers: { "content-type": "application/json", "x-token": token, "x-join": join }, body: JSON.stringify({ action, month, ...extra }) });
   const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || "Something went wrong"); return j }
-async function load() { try { S = await call("state"); render() } catch (e) { $("#sub").textContent = e.message; $("#app").textContent = "" } }
+async function load() { try { S = await call("state"); render() } catch (e) {
+  if (e.message === "Invalid link" && join) { try { localStorage.removeItem("ss_t") } catch (x) {} token = ""; return chooser() } // stale saved login: start over from the name list
+  $("#sub").textContent = e.message; $("#app").textContent = "" } }
 async function act(action, extra) { if (busy) return; busy = true; try { const r = await call(action, extra); if (action === "remind") alert(r.sent ? "Reminder sent to Telegram ✓" : (r.reason || r.error || "Not sent")); await load() } catch (e) { alert(e.message) } busy = false }
 function shrink(f) { return new Promise((ok, no) => { const i = new Image(); i.onload = () => { const s = Math.min(1, 1400 / Math.max(i.width, i.height)), c = document.createElement("canvas");
   c.width = i.width * s; c.height = i.height * s; c.getContext("2d").drawImage(i, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", .8).split(",")[1]) }; i.onerror = no; i.src = URL.createObjectURL(f) }) }
@@ -73,7 +77,7 @@ const chip = (l, c) => h("span", { class: "chip " + c }, l);
 const av = (m, ms) => h("div", { class: "av", style: "background:" + PAL[Math.max(0, ms.findIndex(x => x.id === m.id)) % PAL.length] }, (m.name[0] || "?").toUpperCase());
 const kind = m => m.paid ? "p" : m.status === "pending" ? "w" : "u";
 const CH = { p: ["Paid", "cp"], w: ["Pending", "cw"], u: ["Unpaid", "cu"] };
-const BUN = '<svg class="bunny" viewBox="0 0 240 230" aria-hidden="true"><ellipse cx="72" cy="64" rx="18" ry="56" fill="#fff" transform="rotate(-16 72 64)"/><ellipse cx="136" cy="72" rx="17" ry="52" fill="#fff" transform="rotate(18 136 72)"/><ellipse cx="72" cy="168" rx="94" ry="84" fill="#fff"/><circle cx="24" cy="150" r="40" fill="#fff" stroke="#2740C8" stroke-width="2.5"/><circle cx="26" cy="148" r="15" fill="#2740C8"/><circle cx="34" cy="139" r="5" fill="#D6E4F0"/><circle cx="130" cy="172" r="42" fill="#fff" stroke="#2740C8" stroke-width="2.5"/><circle cx="126" cy="164" r="17" fill="#2740C8"/><circle cx="136" cy="153" r="5.5" fill="#D6E4F0"/><polygon points="54,200 72,204 57,215" fill="#2740C8"/></svg>';
+const BUN = "<svg class=\"bunny\" aria-hidden=\"true\" width=\"198\" height=\"222\" viewBox=\"0 0 198 222\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M144.015 206.327C126.873 249.416 69.33 266.983 15.4885 245.564C-38.3529 224.144 -68.1039 171.85 -50.9621 128.761C-33.8203 85.672 23.723 68.1053 77.5645 89.5247C131.406 110.944 161.157 163.238 144.015 206.327Z\" fill=\"white\"/> <path d=\"M72.5948 93.4156C59.0149 127.551 37.4252 151.014 24.3727 145.821C11.3202 140.629 11.7478 108.747 25.3276 74.6116C38.9075 40.4762 60.4972 17.0134 73.5497 22.206C86.6022 27.3985 86.1747 59.2802 72.5948 93.4156Z\" fill=\"white\"/> <path d=\"M121.831 113.003C108.252 147.139 87.1027 170.777 74.5941 165.801C62.0855 160.824 62.9539 129.118 76.5337 94.9826C90.1136 60.8472 111.262 37.209 123.771 42.1852C136.28 47.1614 135.411 78.8677 121.831 113.003Z\" fill=\"white\"/> <mask id=\"stroke0_6_666\" fill=\"white\"> <path d=\"M46.0367 154.44C39.358 171.228 19.8358 179.224 2.43249 172.301C-14.9708 165.378 -23.6649 146.156 -16.9863 129.368C-10.3076 112.58 9.21461 104.583 26.6179 111.507C44.0212 118.43 52.7153 137.652 46.0367 154.44Z\"/> </mask> <path d=\"M46.0367 154.44C39.358 171.228 19.8358 179.224 2.43249 172.301C-14.9708 165.378 -23.6649 146.156 -16.9863 129.368C-10.3076 112.58 9.21461 104.583 26.6179 111.507C44.0212 118.43 52.7153 137.652 46.0367 154.44Z\" stroke-width=\"2\" stroke=\"#263FBD\" mask=\"url(#stroke0_6_666)\"/> <mask id=\"stroke1_6_666\" fill=\"white\"> <path d=\"M120.877 184.213C114.198 201.001 94.6756 208.997 77.2723 202.074C59.869 195.151 51.175 175.929 57.8536 159.141C64.5322 142.353 84.0545 134.356 101.458 141.28C118.861 148.203 127.555 167.425 120.877 184.213Z\"/> </mask> <path d=\"M120.877 184.213C114.198 201.001 94.6756 208.997 77.2723 202.074C59.869 195.151 51.175 175.929 57.8536 159.141C64.5322 142.353 84.0545 134.356 101.458 141.28C118.861 148.203 127.555 167.425 120.877 184.213Z\" stroke-width=\"2\" stroke=\"#263FBD\" mask=\"url(#stroke1_6_666)\"/> <ellipse cx=\"21.8216\" cy=\"143.633\" rx=\"13.7773\" ry=\"14.1762\" transform=\"rotate(21.6938 21.8216 143.633)\" fill=\"#263FBD\"/> <ellipse cx=\"76.9666\" cy=\"165.571\" rx=\"13.7773\" ry=\"14.1762\" transform=\"rotate(21.6938 76.9666 165.571)\" fill=\"#263FBD\"/> <ellipse cx=\"32.1179\" cy=\"140.687\" rx=\"5.29898\" ry=\"5.45238\" transform=\"rotate(21.6938 32.1179 140.687)\" fill=\"#D8E3E6\"/> <ellipse cx=\"87.2632\" cy=\"162.625\" rx=\"5.29898\" ry=\"5.45238\" transform=\"rotate(21.6938 87.2632 162.625)\" fill=\"#D8E3E6\"/> <path d=\"M39.3653 183.404C39.929 183.07 40.6564 183.359 40.8366 183.989L44.4647 196.677C44.693 197.476 43.9051 198.189 43.1336 197.882L28.1528 191.922C27.3813 191.615 27.2983 190.556 28.0126 190.132L39.3653 183.404Z\" fill=\"#263FBD\"/> </svg>";
 
 function gauge(ms, st) {
   const tot = ms.length || 1, paid = ms.filter(m => m.paid).length, pend = ms.filter(m => m.status === "pending" && !m.paid).length, A = parseFloat(st.amount), hasA = isFinite(A);
@@ -123,6 +127,7 @@ function adminView(app, ms, st) {
       h("div", { class: "nm" }, h("b", {}, m.name), h("span", {}, m.paid ? "Paid" + (m.paid_at ? " " + sdate(m.paid_at) : "") : m.status === "rejected" ? "Receipt rejected" : "Not paid yet")), chip(c[0], c[1]));
     head.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); head.click() } };
     app.append(h("div", { class: "row" }, head, a.children.length ? a : null)) });
+  if (S.join) app.append(btn("Copy shared link for friends", () => { const u = location.origin + location.pathname + "?j=" + encodeURIComponent(S.join); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => alert("Shared link copied. Send it to your group chat.")).catch(() => prompt("Copy this link:", u)) }, "acc"));
   const nm = h("input", { placeholder: "Friend's name" }), tg = h("input", { placeholder: "Telegram username (optional, for @mention)" });
   app.append(btn("Add a member", () => { acc.add = !acc.add; render() }, "acc"), ...(acc.add ? [h("div", { class: "card" }, nm, tg, h("div", { class: "acts" }, btn("Add", () => nm.value.trim() && act("add", { name: nm.value.trim(), tg: tg.value.trim() }), "gd")))] : []));
   const am = h("input", { placeholder: "Amount each (e.g. 90)", value: st.amount || "" }), pt = h("input", { placeholder: "Pay to (e.g. GCash 09XX XXX XXXX – name)", value: st.pay_to || "" });
@@ -131,10 +136,20 @@ function adminView(app, ms, st) {
 function render() {
   const app = $("#app"); app.textContent = ""; const ms = S.members, st = S.settings, paid = ms.filter(m => m.paid).length, A = parseFloat(st.amount);
   $("#sub").textContent = S.admin ? "Admin view" : "Hi " + S.me.name + "!";
+  if (!S.admin && join) $("#sub").append(" · ", h("a", { href: "#", onclick: e => { e.preventDefault(); try { localStorage.removeItem("ss_t") } catch (x) {} token = ""; S = null; chooser() } }, "Not you?"));
   app.append(h("div", { class: "nav" }, btn("‹ Prev", () => shift(-1)), h("b", {}, label()), btn("Next ›", () => shift(1))));
   const sum = h("div", { class: "card" }, h("div", { class: "sum" }, h("b", {}, paid + " of " + ms.length + " paid"), h("span", {}, isFinite(A) ? money(A) + " each" : "")), gauge(ms, st));
   if (S.admin && ms.some(m => !m.paid && m.status !== "pending")) sum.append(btn("Send Telegram reminder now", () => act("remind"), "grn"));
   app.append(sum);
   S.admin ? adminView(app, ms, st) : memberView(app, ms, st) }
-load();
+function start() { if (token || !join) load(); else chooser() }
+async function chooser() {
+  $("#sub").textContent = "Who are you?"; const app = $("#app"); app.textContent = "";
+  try { const r = await call("roster");
+    if (!r.members.length) { app.append(h("div", { class: "sub" }, "No names yet. Ask the admin to add you.")); return }
+    app.append(h("h2", {}, "Tap your name"));
+    r.members.forEach((m, i) => app.append(h("button", { class: "row pick", onclick: () => claim(m) }, h("div", { class: "rowh" }, h("div", { class: "av", style: "background:" + PAL[i % PAL.length] }, (m.name[0] || "?").toUpperCase()), h("div", { class: "nm" }, h("b", {}, m.name))))));
+  } catch (e) { $("#sub").textContent = e.message } }
+async function claim(m) { if (busy) return; busy = true; try { const r = await call("claim", { member_id: m.id }); token = r.token; try { localStorage.setItem("ss_t", token) } catch (e) {} busy = false; load() } catch (e) { busy = false; alert(e.message) } }
+start();
 </script></body></html>
